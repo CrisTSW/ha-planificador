@@ -1,0 +1,11 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Plan Scheduler",
+        "description": "Add the planner and open Plans from the sidebar to create presets and schedules."
+      }
+    },
+    "abort": {"already_configured": "The planner is already installed."}
+  }
+}

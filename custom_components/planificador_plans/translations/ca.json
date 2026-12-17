@@ -1,0 +1,11 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Planificador de plans",
+        "description": "Instal·la el planificador i obre'l des de la barra lateral per crear presets i plans."
+      }
+    },
+    "abort": {"already_configured": "El planificador ja està instal·lat."}
+  }
+}

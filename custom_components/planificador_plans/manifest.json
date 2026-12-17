@@ -1,0 +1,13 @@
+{
+  "domain": "planificador_plans",
+  "name": "Planificador de plans",
+  "categories": ["productivity_information"],
+  "codeowners": ["@CrisTSW"],
+  "config_flow": true,
+  "dependencies": ["frontend", "http", "websocket_api"],
+  "documentation": "https://github.com/CrisTSW/ha-planificador#readme",
+  "integration_type": "service",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/CrisTSW/ha-planificador/issues",
+  "version": "1.0.0"
+}

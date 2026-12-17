@@ -1,0 +1,13 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Planificador de planes",
+        "description": "Añade el planificador y abre Plans en la barra lateral para crear preajustes y planes."
+      }
+    },
+    "abort": {
+      "already_configured": "El planificador ya está instalado."
+    }
+  }
+}
